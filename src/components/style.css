@@ -1,0 +1,109 @@
+/* Reset default margins */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #d3cce3, #e9e4f0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main weather container */
+.weather-container {
+    background-color: #ffffffcc;
+    backdrop-filter: blur(6px);
+    padding: 30px 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Heading (City + Country) */
+.weather-container h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* General paragraph styling */
+.weather-container p {
+    margin: 8px 0;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Date styling */
+.weather-container .date {
+    font-style: italic;
+    color: #888;
+    margin-top: 10px;
+}
+
+/* Weather icon */
+.weather-icon {
+    width: 90px;
+    height: 90px;
+}
+
+/* Weather description */
+.description {
+    text-transform: capitalize;
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* Loading and Error styles */
+.loading,
+.error {
+    font-size: 18px;
+    text-align: center;
+}
+
+.error {
+    color: red;
+}
+
+/* Input and button container */
+.client-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Input field styling */
+.client-container input {
+    padding: 10px;
+    font-size: 15px;
+    width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.client-container input:focus {
+    border-color: #7e57c2;
+    box-shadow: 0 0 5px rgba(126, 87, 194, 0.5);
+}
+
+/* Button styling */
+.client-container button {
+    padding: 10px 16px;
+    background-color: #7e57c2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.client-container button:hover {
+    background-color: #5e35b1;
+}
